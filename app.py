@@ -17,7 +17,7 @@ def home():
 
 
 
-@app.post("/log")
+@app.post("/log-name")
 def login(person: Human):
     human = Human(name=person.name, age=person.age, weight=person.weight, height=person.height)
     d.append(human)
