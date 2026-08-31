@@ -11,9 +11,10 @@ class Human(BaseModel):
     height: float
 
 
-@app.get("/")
+@app.get("/home")
 def home():
     return "welcome to home page"
+
 
 
 @app.post("/log")
